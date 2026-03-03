@@ -27,3 +27,4 @@ print("Sayın ve pek değerli"+" "+guests[2]+" "+"hazretleri, hanemde bir yemeğ
 print("Sayın ve pek değerli"+" "+guests[3]+" "+"hazretleri, hanemde bir yemeğe teşrif eder misiniz?")
 print("Sayın ve pek değerli"+" "+guests[4]+" "+"hazretleri, hanemde bir yemeğe teşrif eder misiniz?")
 print("Sayın ve pek değerli"+" "+guests[5]+" "+"hazretleri, hanemde bir yemeğe teşrif eder misiniz?")
+
