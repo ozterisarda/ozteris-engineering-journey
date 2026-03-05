@@ -18,6 +18,3 @@ digits = [1, 8, 27, 64, 125, 216, 343, 512, 729, 1000]
 print(min(digits))
 print(max(digits))
 print(sum(digits))
-
-pizzas2 = pizzas[:]
-print(pizzas2)

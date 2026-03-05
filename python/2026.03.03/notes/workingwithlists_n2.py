@@ -166,3 +166,32 @@ for letter in letters[:3]:
 '''
 # Listeleri bölmeyi kullanarak listemizin belli bir kısmıyla loop işlemi yapabiliriz. 
 
+## Listeleri Kopyalamak
+'''
+my_foods = ["Kebab", "Pizza", "Cheeseburger"]
+friends_foods = my_foods[:]
+print(my_foods)
+print(friends_foods)
+: ['Kebab', 'Pizza', 'Cheeseburger']
+: ['Kebab', 'Pizza', 'Cheeseburger']
+'''
+# Bir listeyi kopyalamak için listeyi oluşturup kopyalayacağımız listenin baştan
+# sona işaretli kısmına eşitlemek yeterli olacaktır. 
+# Böylece farklı isimli iki aynı listemiz olacak. Eğer listenin belli bir bölümünü istiyorsak 
+# eşitlediğimiz listenin içine "[]" içinde hangi kısmı istediğimizi belirtebiliriz.
+'''
+my_foods = ["Kebab", "Pizza", "Cheeseburger"]
+friends_foods = my_foods[:]
+my_foods.append("Cake")
+friends_foods.append("Soap")
+print(my_foods)
+print(friends_foods)
+: ['Kebab', 'Pizza', 'Cheeseburger', 'Cake']
+: ['Kebab', 'Pizza', 'Cheeseburger', 'Soap']
+'''
+# Örnekteki gibi listeleri kopyaladıktan sonra ikisine farklı işlemler uygulayıp işleri
+# otomatikleştirmiş olabiliriz. Önemli bir not olarak eğer kopya listeyi direkt olarak
+# orjinale eşitleseydik bu gerçek bir kopya değil ojinalin yansıması olurdu. Çünkü kopya
+# üzerinde orjinalin etiketiyle yaşamaya devam eder ve orjinale yapılan işlemleri kendi de
+# uygulardı. Yapmamız gereken baştan sona olan kısmı istediğimizi belirtmek.
+
