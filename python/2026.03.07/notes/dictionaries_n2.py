@@ -114,7 +114,7 @@ for name, languages in favorite_languages.items():
 # anahtar başına düşen birden çok değeri döndürebiliriz. Ayrıca anahtarın karşılığına gelen
 # değer sayısına bağlı olarak farklı çıktılar da üretebiliriz. Ek not olarak sözlük ve listeleri
 # çok derin iç içe geçirmemelisiniz. Çoğu zaman daha kolay bir çözüm yolu vardır.
-
+'''
 users = {
     "aeinstein": {
         "first":"albert",
@@ -138,6 +138,22 @@ for username, user_info in users.items():
     print("Full name: "+full_name.title())
     print("Location: "+user_info["location"].title())
     print()
-
+: Username: aeinstein
+: Full name: Albert Einstein
+: Location: Berlin
+: 
+: Username: mcuriu
+: Full name: Marie Curie
+: Location: Paris
+: 
+: Username: aözteriş
+: Full name: Arda Özteriş
+: Location: Kocaeli
+'''
+# Pythonda sözlüklerin içinde sözlükler saklamak da mümkün demiştik. Yukarıda gördüğünüz gibi
+# Sözlüklerin içinde sözlükler saklayabilir ve böylece misal kullanıcı verilerini saklayabilir,
+# sonrasında ise kolayca bu verilere erişebiliriz. Böylece ilk sözlüğümüzün değeri başka bir
+# sözlük, iç sözlüğümüzün değeri ise kullanıcının bilgileri olur. 
+ 
 
 
