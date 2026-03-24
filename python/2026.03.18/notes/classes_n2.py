@@ -74,7 +74,7 @@ car_1.read_odometer()
 # özelliğin değerini değiştirebilecek bir fonksiyon tanımlamaktır. Yukarıdaki gibi
 # self ve girilecek bir değiştirme değeri alan bir fonksiyon tanımlarız ve
 # self.degistirilecek_deger ile değere erişip o değeri girilen değerle değiştiririz.
-
+'''
 class Car:
     """A simple attempt to represent a car."""
 
@@ -100,3 +100,10 @@ car_1.update_odometer(25)
 car_1.read_odometer()
 car_1.update_odometer(23)
 car_1.read_odometer()
+: It's a 2013 Toyota Corolla.
+: This car has 25 miles on it.
+: You can't roll back an odometer!
+: This car has 25 miles on it.
+'''
+# Yukarıdaki gibi özelliği değiştiren modüle şartlar ve yeni durumlar da ekleyerek güncellemeyi
+# daha gerçeğe uygun hale getirebilirsiniz.
