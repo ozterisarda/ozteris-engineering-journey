@@ -131,7 +131,7 @@ my_car_2.read_gas_meter()
 # için bu yeni işlev işlevsiz bir işlev olmalıdır.
 
 ## Class in Class
-
+'''
 class Car():
     def __init__(self, make, model, year):
         self.make = make
@@ -146,3 +146,10 @@ class Car():
             print(str(self.gas)+"L gas remaining.")
 my_car = Car("mercedes", "s class", 2013)
 my_car.Gas().gas_value()
+: 100L gas remaining.
+'''
+# Gerçek hayattaki olguları class'larla temsil ettikçe bir class'da
+# çok fazla özellik olduğunu farkedeceksiniz. Bu özellikleri class
+# içinde ayrı class olarak yazabilir ve böylece gruplandırabiliriz.
+# Bunu yapmak için class'ımızın içinde yeni bir class oluşturacak ve 
+# bu class'ı ana class'ımızda bir özellik olarak tanımlayacağız.
