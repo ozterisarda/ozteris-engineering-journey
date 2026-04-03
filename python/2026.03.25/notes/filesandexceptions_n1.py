@@ -28,7 +28,15 @@ with open('2026.03.25\\notes\\pi_digits.txt') as file_object:
 '''
 # Bazen açmak istediğimiz dosya kodumuzla aynı dizinde olmayabilir. Farklı dizindeki dosyları 
 # açmak ve kullanmak için open() fonksiyonunun içine dizinin tam konumunu gireriz.
-
+'''
 with open('2026.03.25\\notes\\pi_digits.txt') as file_object:
     for line in file_object:
         print(line.rstrip())
+: 3.1415926535
+:   8979323846
+:   2643383279
+'''
+# Bundan önce dosyalardaki tüm bilgiyi tek seferde read() modülüyle okumayı öğrenmiştik.
+# Bazen ise dosyanın içindeki bilgileri satır satır okumayı isteyebilirsiniz.
+# for döngüsü kullanarak bir dosyanın içindeki bilgileri satır satır okuyabiliriz.
+# Daha sonrasında ise yazdırırken ekstra boşluklardan kaçınmak için rstrip() kullanıyoruz.
