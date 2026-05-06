@@ -27,10 +27,11 @@ if det_A != 0:
 '''
 # Bir matrisin determinantı 0 olduğunda uzayın başka bir boyuta çöktüğünü biliriz. Uzay çöktükten sonra
 # kalan bağımsız boyut sayısına rank, yol olan yani 0'a giden boyutların oluşturduğu uzaya null space denir.
-
+'''
 A = np.array([[1, 2], [2, 4]])
 det_A = np.linalg.det(A)
 rank_A = np.linalg.matrix_rank(A)
 if det_A == 0:
     print("Determinant: "+str(det_A))
     print("Rank: "+str(rank_A))
+'''

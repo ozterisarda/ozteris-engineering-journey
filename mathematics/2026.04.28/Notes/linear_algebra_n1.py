@@ -9,10 +9,11 @@ plt.grid()
 
 plt.axhline(0, color='black')
 plt.axvline(0, color='black')
-'''
+
 # Bir vektör oluşturuyoruz np.array([vektörx, vektöry]) ve bu vektörü göstermek için 0, 0 yani orijinden başlayıp
 # vektörümüzün x ve y koordinatlarına giden bir ok çizdiriyoruz plt.quiver(başlangıçx, başlangıçy, vektörx, vektöry). Sonrasında
 # ise plt.show() fonksiyonu ile vektör uzayımızı gösteriyoruz.
+'''
 v = np.array([1, 2])
 plt.quiver(0,0, v[0], v[1], angles="xy", scale_units="xy", scale=1)
 plt.show()
@@ -71,15 +72,17 @@ plt.show()
 # Bir vektörü üst üste iki matris ile transforme etmek için önce biriyle, sonra diğeriyle çarpmak yerine iki matrisi birbiriyle
 # çarpıp bu yeni oluşan matrisle vektörü transforme edebiliriz. İki matrisi çarpmak demek matrislerin uzayda yarattığı 
 # dönüşümleri üst üste uygulamak ve bunu yeni bir dönüşüm matrisi olarak saklamak demektir. Pythonda iki matrisi çarpmak için
-# MATRİS @ MATRİS formatı kullanılabilir.
-
+# MATRİS @ MATRİS formatı kullanılabilir. Ayrıca önemli bir not; matris çarpımında matrislerin yerleri çok önemlidir.
+# A @ B ve B @ A farklı sonuçlar verir.
+'''
 v = np.array([1, 1])
 A = np.array([[0,1],[-1,0]]) # 90' döndürme matrisi
 B = np.array([[1,0],[1,1]]) # Shear matrisi
-C = B @ A
+C = A @ B
 t = C @ v
 print(C)
 print(t)
 plt.quiver(0,0, v[0], v[1], angles="xy", scale_units="xy", scale=1)
 plt.quiver(0,0, t[0], t[1], angles="xy", scale_units="xy", scale=1, color="green")
 plt.show()
+'''
