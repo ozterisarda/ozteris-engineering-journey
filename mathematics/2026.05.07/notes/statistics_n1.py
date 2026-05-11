@@ -14,8 +14,10 @@ plt.show()
 # standart sapma ve varyans(standart sapmanın karesi)'tır. Bir normal'in standart sapması eğrinin ne kadar geniş
 # olması gerektiğini anlatır. Eğrinin genişliği ise eğrinin ne kadar uzun olacağını belirler.
 #  Python'da normal bir veri oluşturmak için np.random.normal(ORTALAMA=, STANDART SAPMA=, ÖLÇEK=) kullanılır. 
-data = np.random.normal(loc=0, scale=4, size=100000)
-data2 = np.random.normal(loc=0, scale=1, size=100000)
-plt.hist(data, density=True, bins=500)
-plt.hist(data2, density=True, bins=500)
+'''
+data = np.random.normal(loc=0, scale=4, size=100000) # İlk datamız, standart sapması yüksek, eğri geniş ve alçak.
+data2 = np.random.normal(loc=0, scale=1, size=100000) # İkinci datamız, standart sapması düşük, eğri dar ve yüksek.
+plt.hist(data, density=True, bins=500, color="red") 
+plt.hist(data2, density=True, bins=500, color="blue")
 plt.show()
+'''
