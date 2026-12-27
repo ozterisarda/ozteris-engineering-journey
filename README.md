@@ -1,40 +1,20 @@
-# Engineering Foundations
+# Engineering Notebook
 
-I use this repository to document how I learn programming and mathematics through Python. The work follows two tracks: exercises from Eric Matthes' *Python Crash Course* and mathematical experiments inspired by 3Blue1Brown.
+This is my notebook and progress log as I work toward becoming an AI engineer. I keep dated notes, exercises, and small experiments here to track how my understanding changes over time.
 
-## Selected work
+## Progress so far
 
-| Topic | What to look for |
-| --- | --- |
-| [Object-oriented Python](python/2026.03.25/exercises/classes_ex9.py) | How an electric car delegates range estimates and upgrades to a battery class. |
-| [Linear transformations](mathematics/2026.04.29/notes/linear_algebra_n2.py) | Plotting vectors before and after a transformation and comparing the determinants of matrix products. |
-| [Change of basis](mathematics/2026.05.06/notes/linear_algebra_n4.py) | Expressing the same vector in different coordinate systems. |
-| [Descriptive statistics](mathematics/2026.05.11/notes/statistics_n2.py) | Exploring the mean and median of a sample in Python. |
+- **[Python](python/)** — I completed Eric Matthes’ *Python Crash Course* and practiced the concepts through exercises and small projects.
+- **[Mathematics](mathematics/)** — Inspired by 3Blue1Brown, I used Python to explore linear transformations, derivatives, and descriptive statistics.
 
-## Browse by subject
+## Learning plan
 
-- [Python](python/) covers data structures, control flow, functions, modules, classes and file handling.
-- [Mathematics](mathematics/) covers linear algebra, calculus and statistics using NumPy and Matplotlib.
+I’ll start with Harvard’s CS50 AI. At each stage, I’ll apply what I learn in a project before moving on. Larger projects will have their own repositories.
 
-Each folder named `YYYY.MM.DD` records a study session. I keep notes alongside the code, mostly in Turkish. Some files contain several independent examples in triple-quoted blocks, so running the file only executes the active example.
-
-## Run an example
-
-From the repository root, run the battery exercise with Python 3. It uses only the standard library.
-
-```bash
-python python/2026.03.25/exercises/classes_ex9.py
-```
-
-Expected output
-
-```text
-Battery upgraded.
-Long range
-```
-
-For the mathematics examples, install NumPy and Matplotlib in your Python environment.
-
-```bash
-python -m pip install numpy matplotlib
-```
+1. Harvard — *CS50’s Introduction to Artificial Intelligence with Python*
+2. Andrew Ng — *Machine Learning Specialization*
+3. Andrej Karpathy — *Neural Networks: Zero to Hero*
+4. Hugging Face — *LLM Course*
+5. Chip Huyen — *AI Engineering*
+6. Hugging Face — *Agents Course*
+7. Carnegie Mellon University — *Machine Learning in Production*
